@@ -1,0 +1,41 @@
+# ROS 2 workspace build artifacts
+build/
+install/
+log/
+
+# Datasets and large binary archives
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ROS 1 / ROS 2 bags
+*.bag
+*.db3
+*.db3-shm
+*.db3-wal
+*.mcap
+odometry_record/
+ros2bag/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary, editor, and OS files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
